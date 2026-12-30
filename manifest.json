@@ -1,0 +1,10 @@
+{
+  "name": "EPNIVA — Perícia Veicular (IGP / 4ª CRP)",
+  "short_name": "EPNIVA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F6FA",
+  "theme_color": "#2F4EE8",
+  "lang": "pt-BR",
+  "icons": []
+}
